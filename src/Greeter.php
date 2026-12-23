@@ -9,7 +9,8 @@ function greet($name, $mood)
     $greeting = 'Howdy, ' . $name . '!';
     switch ($mood) {
         case 0:
-            $greeting = $greeting . ' Welcome!';
+            $greeting = $greeting . ' Welcome! Again!';
+            break;
         case 1:
             $greeting = $greeting . ' Again!';
             break;
